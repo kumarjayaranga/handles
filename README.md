@@ -6,6 +6,7 @@ Explore local code dependencies, trace possible change impacts, and build focuse
 
 ## Download
 
+- [Handles website](https://kumarjayaranga.github.io/handles/)
 - [Download Handles Free](https://github.com/kumarjayaranga/handles/releases/latest/download/Handles-Free.zip)
 - [Watch the 30-second demo](https://github.com/kumarjayaranga/handles/releases/latest/download/Handles-demo.mp4)
 - [Get Handles Pro for $19](https://kumarjaya.gumroad.com/l/handles-pro)
@@ -28,3 +29,4 @@ Source code is analyzed locally. Browser project notes are saved under the folde
 Open an issue to report a missed import or suggest a feature. Please use a minimal example and remove private code and credentials.
 
 Third-party notices are available in Notices.txt. The download is a compiled application. Handles 1.0 is a commercial product with a free edition.
+
